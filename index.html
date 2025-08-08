@@ -2,124 +2,172 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Auto Folierung – Vollfolierung, Teilfolierung, Lackschutzfolie (PPF) & Scheibentönung in Perfektion.">
-  <title>Meisterwerk Folienservice – Auto Folierung</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meisterwerk – Auto Folierung</title>
+  <meta name="description" content="Meisterwerk Folienservice – präzise Auto Folierung, PPF und Scheibentönung. Minimalistisches Design, maximale Wirkung.">
   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-  <style>body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}</style>
+  <style>
+    /* System font stack – nutzt auf Apple-Geräten automatisch San Francisco */
+    html,body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif}
+    /* Glassy, compact navbar */
+    .nav-glass{backdrop-filter:saturate(180%) blur(20px); background:rgba(255,255,255,.72)}
+    .btn{display:inline-block;padding:.875rem 1.25rem;border-radius:9999px;font-weight:600}
+    .btn-primary{background:#111;color:#fff}
+    .btn-primary:hover{background:#000}
+    .btn-ghost{background:rgba(0,0,0,.04)}
+    .shadow-soft{box-shadow:0 10px 30px rgba(0,0,0,.08)}
+    .ring-soft{box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+    /* Smooth reveal on scroll */
+    .reveal{opacity:0;transform:translateY(24px);transition:all .7s cubic-bezier(.2,.6,.2,1)}
+    .reveal.show{opacity:1;transform:none}
+    /* Hero gradient */
+    .hero{background: radial-gradient(1200px 600px at 50% -20%, rgba(0,0,0,.08), transparent), #f7f7f8}
+    /* Image treatment */
+    .frame{border-radius:24px; overflow:hidden}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(0,0,0,.08),transparent)}
+  </style>
 </head>
-<body class="text-gray-900">
-
-  <!-- Navbar -->
-  <header class="fixed top-0 left-0 right-0 bg-white bg-opacity-80 backdrop-filter backdrop-blur border-b border-gray-100 z-50">
-    <div class="max-w-7xl mx-auto flex items-center justify-between px-5 py-3">
-      <a href="#" class="font-extrabold tracking-tight text-xl">Meisterwerk <span class="text-yellow-500">Folienservice</span></a>
-      <nav class="space-x-5 hidden md:block">
-        <a href="#leistungen" class="hover:text-yellow-600">Leistungen</a>
-        <a href="#galerie" class="hover:text-yellow-600">Galerie</a>
-        <a href="#ablauf" class="hover:text-yellow-600">Ablauf</a>
-        <a href="#bewertungen" class="hover:text-yellow-600">Bewertungen</a>
-        <a href="#kontakt" class="hover:text-yellow-600">Kontakt</a>
+<body class="text-gray-900 antialiased">
+  <!-- NAV -->
+  <header class="nav-glass fixed top-0 inset-x-0 z-50 border-b border-black border-opacity-[.06]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between">
+      <a href="#" class="font-semibold tracking-tight">Meisterwerk</a>
+      <nav class="hidden md:flex items-center space-x-7 text-sm">
+        <a href="#folierung" class="hover:text-black">Folierung</a>
+        <a href="#ppf" class="hover:text-black">PPF</a>
+        <a href="#tint" class="hover:text-black">Tönung</a>
+        <a href="#galerie" class="hover:text-black">Galerie</a>
+        <a href="#kontakt" class="hover:text-black">Kontakt</a>
       </nav>
-      <a href="#kontakt" class="ml-4 bg-yellow-500 text-black px-4 py-2 rounded font-semibold">Angebot</a>
+      <a href="#kontakt" class="btn btn-primary text-sm">Anfrage</a>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="relative bg-gray-900 text-white min-h-screen flex items-center justify-center">
-    <img src="assets/hero.webp" alt="Auto Folierung" class="absolute inset-0 w-full h-full object-cover opacity-50">
-    <div class="relative text-center p-5 mt-16">
-      <h1 class="text-4xl md:text-6xl font-extrabold mb-4">Auto Folierung – Premium Finish</h1>
-      <p class="text-lg md:text-xl mb-6">Vollfolierung • Teilfolierung • Lackschutzfolie (PPF) • Scheibentönung</p>
-      <div class="space-x-3">
-        <a href="#galerie" class="bg-white text-gray-900 px-6 py-3 rounded font-semibold inline-block mb-3">Vorher / Nachher</a>
-        <a href="#kontakt" class="bg-yellow-500 text-black px-6 py-3 rounded font-semibold inline-block mb-3">Jetzt Angebot</a>
+  <!-- HERO -->
+  <section class="hero pt-28 pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-semibold leading-tight">
+        Unverkennbar. <span class="text-gray-500">Wie eine neue Karosserie.</span>
+      </h1>
+      <p class="mt-5 text-lg text-gray-600 max-w-2xl mx-auto">
+        Präzise Auto-Folierung, Lackschutzfolie (PPF) und Scheibentönung – entwickelt für ein Finish, das einfach „fertig“ aussieht.
+      </p>
+      <div class="mt-8 space-x-3">
+        <a href="#galerie" class="btn btn-primary">Arbeiten sehen</a>
+        <a href="#kontakt" class="btn btn-ghost">Direkt anfragen</a>
+      </div>
+
+      <div class="mt-14 frame shadow-soft ring-soft reveal">
+        <img src="assets/hero.webp" alt="Hero Car" class="w-full h-auto">
       </div>
     </div>
   </section>
 
-  <!-- Leistungen -->
-  <section class="py-16 bg-white" id="leistungen">
-    <div class="max-w-7xl mx-auto px-5">
-      <h2 class="text-3xl font-extrabold text-center mb-12">Unsere Leistungen</h2>
-      <div class="grid md:grid-cols-4 gap-8 text-center">
-        <div class="p-4 border rounded-lg">
-          <img src="assets/leistung1.webp" alt="" class="mx-auto mb-4 rounded">
-          <h3 class="font-semibold mb-2">Vollfolierung</h3>
-          <p>Komplette Farbveränderung in Premium-Qualität – lackschonend & individuell.</p>
+  <div class="divider"></div>
+
+  <!-- PRODUCT STYLE SECTIONS -->
+  <section id="folierung" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div class="order-2 md:order-1 reveal">
+        <h2 class="text-3xl sm:text-4xl font-semibold">Vollfolierung</h2>
+        <p class="mt-4 text-gray-600">Nahtarme Verlegung, präzise Kanten, thermisch gesetzt. Matt, Gloss, Satin – du bestimmst die Sprache, wir liefern die Perfektion.</p>
+        <ul class="mt-6 text-gray-700 space-y-2">
+          <li>• OEM‑Look ohne Lackierung</li>
+          <li>• Rückrüstbar, lackschonend</li>
+          <li>• Premiumfolien von 3M / Avery / Oracal</li>
+        </ul>
+        <div class="mt-6">
+          <a href="#kontakt" class="btn btn-primary">Preis anfragen</a>
         </div>
-        <div class="p-4 border rounded-lg">
-          <img src="assets/leistung2.webp" alt="" class="mx-auto mb-4 rounded">
-          <h3 class="font-semibold mb-2">Teilfolierung</h3>
-          <p>Akzente setzen: Dach, Spiegel, Motorhaube – sportlich & einzigartig.</p>
-        </div>
-        <div class="p-4 border rounded-lg">
-          <img src="assets/leistung3.webp" alt="" class="mx-auto mb-4 rounded">
-          <h3 class="font-semibold mb-2">Lackschutzfolie (PPF)</h3>
-          <p>Unsichtbarer Schutz vor Steinschlägen, Kratzern und Witterung.</p>
-        </div>
-        <div class="p-4 border rounded-lg">
-          <img src="assets/leistung4.webp" alt="" class="mx-auto mb-4 rounded">
-          <h3 class="font-semibold mb-2">Scheibentönung</h3>
-          <p>Mehr Privatsphäre, UV-Schutz und ein stylischer Look – TÜV-konform.</p>
-        </div>
+      </div>
+      <div class="order-1 md:order-2 frame shadow-soft ring-soft reveal">
+        <img src="assets/vol-folierung.webp" alt="Vollfolierung" class="w-full h-auto">
       </div>
     </div>
   </section>
 
-  <!-- Galerie -->
-  <section class="py-16 bg-gray-50" id="galerie">
-    <div class="max-w-7xl mx-auto px-5">
-      <h2 class="text-3xl font-extrabold text-center mb-12">Vorher / Nachher</h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <img src="assets/gal1.webp" alt="Vorher Nachher" class="rounded shadow">
-        <img src="assets/gal2.webp" alt="Vorher Nachher" class="rounded shadow">
-        <img src="assets/gal3.webp" alt="Vorher Nachher" class="rounded shadow">
+  <section id="ppf" class="py-20 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div class="frame shadow-soft ring-soft reveal">
+        <img src="assets/ppf.webp" alt="PPF Schutz" class="w-full h-auto">
+      </div>
+      <div class="reveal">
+        <h2 class="text-3xl sm:text-4xl font-semibold">PPF – Lackschutz, der verschwindet.</h2>
+        <p class="mt-4 text-gray-600">Selbstheilende Polyurethanfolie mit hochglänzendem oder mattem Finish. Unsichtbarer Schutz vor Steinschlag, Kratzern und UV.</p>
+        <ul class="mt-6 text-gray-700 space-y-2">
+          <li>• Computergeschnittene Templates</li>
+          <li>• Kanten umgelegt, minimal sichtbare Stöße</li>
+          <li>• 8–10 Jahre Herstellergarantie</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- Ablauf -->
-  <section class="py-16 bg-white" id="ablauf">
-    <div class="max-w-5xl mx-auto px-5 text-center">
-      <h2 class="text-3xl font-extrabold mb-12">So läuft es ab</h2>
-      <div class="grid md:grid-cols-4 gap-6">
-        <div><span class="text-yellow-500 text-4xl font-extrabold">1</span><p class="mt-2">Beratung & Farbauswahl</p></div>
-        <div><span class="text-yellow-500 text-4xl font-extrabold">2</span><p class="mt-2">Fahrzeugvorbereitung</p></div>
-        <div><span class="text-yellow-500 text-4xl font-extrabold">3</span><p class="mt-2">Folierung in Perfektion</p></div>
-        <div><span class="text-yellow-500 text-4xl font-extrabold">4</span><p class="mt-2">Übergabe & Pflegehinweise</p></div>
+  <section id="tint" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div class="order-2 md:order-1 reveal">
+        <h2 class="text-3xl sm:text-4xl font-semibold">Scheibentönung</h2>
+        <p class="mt-4 text-gray-600">Präzise geschnitten, staubfrei verlegt. Mehr Privatsphäre, reduziertes Aufheizen – und ein Look, der alles abrundet.</p>
+        <ul class="mt-6 text-gray-700 space-y-2">
+          <li>• TÜV‑konform & ABE</li>
+          <li>• UV‑Filter & Splitterschutz</li>
+          <li>• Homogene Tönungsgrade</li>
+        </ul>
+      </div>
+      <div class="order-1 md:order-2 frame shadow-soft ring-soft reveal">
+        <img src="assets/tint.webp" alt="Scheibentönung" class="w-full h-auto">
       </div>
     </div>
   </section>
 
-  <!-- Bewertungen -->
-  <section class="py-16 bg-gray-50" id="bewertungen">
-    <div class="max-w-3xl mx-auto px-5 text-center">
-      <h2 class="text-3xl font-extrabold mb-8">Kundenstimmen</h2>
-      <blockquote class="italic bg-white p-6 rounded shadow">
-        „Top Arbeit! Mein Wagen sieht aus wie neu – absolute Empfehlung!“ – <strong>Google Rezension</strong>
-      </blockquote>
+  <!-- GALLERY GRID -->
+  <section id="galerie" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-4xl font-semibold text-center">Galerie</h2>
+      <p class="text-gray-600 text-center mt-3">Edge‑to‑edge. Klar. Unverkennbar.</p>
+
+      <div class="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal1.webp" alt="Projekt 1" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal2.webp" alt="Projekt 2" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal3.webp" alt="Projekt 3" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal4.webp" alt="Projekt 4" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal5.webp" alt="Projekt 5" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal6.webp" alt="Projekt 6" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal7.webp" alt="Projekt 7" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal8.webp" alt="Projekt 8" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal9.webp" alt="Projekt 9" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal10.webp" alt="Projekt 10" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal11.webp" alt="Projekt 11" class="w-full h-auto"></div>
+        <div class="frame shadow-soft ring-soft overflow-hidden"><img src="assets/gal12.webp" alt="Projekt 12" class="w-full h-auto"></div>
+      </div>
     </div>
   </section>
 
-  <!-- Kontakt -->
-  <section class="py-16 bg-yellow-500" id="kontakt">
-    <div class="max-w-4xl mx-auto px-5 text-center text-black">
-      <h2 class="text-3xl font-extrabold mb-4">Jetzt Angebot anfragen</h2>
-      <p class="mb-6">Ruf uns an oder schreib per WhatsApp – wir melden uns schnellstmöglich.</p>
-      <a href="tel:+49123456789" class="bg-black text-white px-6 py-3 rounded font-semibold inline-block mb-4">📞 0123 456789</a>
-      <br>
-      <a href="https://wa.me/49123456789" class="bg-black text-white px-6 py-3 rounded font-semibold inline-block">💬 WhatsApp</a>
-      <p class="text-sm mt-4">Adresse: Musterstraße 1, 10115 Berlin • Öffnungszeiten: Mo–Fr 9–18 Uhr</p>
+  <!-- CTA -->
+  <section id="kontakt" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-4xl font-semibold">Bereit für dein Meisterwerk?</h2>
+      <p class="text-gray-600 mt-3">Schick uns Bilder deines Fahrzeugs und gewünschte Farbe/Finish. Du erhältst ein fixes Angebot.</p>
+      <div class="mt-7 space-x-3">
+        <a href="tel:+49123456789" class="btn btn-primary">📞 0123 456789</a>
+        <a href="https://wa.me/49123456789" class="btn btn-ghost">💬 WhatsApp</a>
+      </div>
+      <p class="text-sm text-gray-500 mt-6">Musterstraße 1, 10115 Berlin • Mo–Fr 9–18 Uhr</p>
     </div>
   </section>
 
-  <footer class="bg-gray-900 text-white text-center py-6">
-    <p>© 2025 Meisterwerk Folienservice – Auto Folierung</p>
+  <footer class="py-10 text-center text-gray-500 text-sm">
+    © 2025 Meisterwerk Folienservice
   </footer>
 
+  <script>
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e => {
+        if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); }
+      });
+    }, {threshold:.2});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  </script>
 </body>
 </html>
